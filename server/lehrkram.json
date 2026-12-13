@@ -1,6 +1,9 @@
 {
   "name": "D-Jugend Training",
   "adresse": "/handball/djugend/",
+  "welten": [
+    "handball"
+  ],
   "sql": [],
   "hinweis": "Keine Datenbank; nur statische Seiten (Trainingsplanung, Taktikboard)."
 }
